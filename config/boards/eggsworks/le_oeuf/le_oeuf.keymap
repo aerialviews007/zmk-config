@@ -20,14 +20,17 @@
             timeout-ms = <50>;
             key-positions = <Q W>;
             bindings = <&kp ESC>;
+        };
         combo_tab {
             timeout-ms = <50>;
             key-positions = <Z X>;
             bindings = <&kp TAB>;
+        };
         combo_del {
             timeout-ms = <50>;
             key-positions = <Y SEMI>;
             bindings = <&kp TAB>;
+        };
         combo_quote {
             timeout-ms = <50>;
             key-positions = <DOT FSLH>;
