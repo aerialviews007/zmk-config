@@ -13,6 +13,7 @@
     tapping-term-ms = <200>;
 };
 
+
 / {
     combos {
         compatible = "zmk,combos";
@@ -36,10 +37,7 @@
             key-positions = <DOT FSLH>;
             bindings = <&kp QUOTE>;
         };
-    };
-};
-
-/ {
+        
     keymap {
         compatible = "zmk,keymap";
 
