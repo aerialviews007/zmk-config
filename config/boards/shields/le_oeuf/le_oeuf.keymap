@@ -41,6 +41,7 @@
             >;
         };
 
+
         nav_layer {
             bindings = <
                       &none          &kp PG_UP    &kp UP        &kp PG_DN     &kp C_VOL_UP                &none        &none         &kp INS       &none          &kp PSCRN
