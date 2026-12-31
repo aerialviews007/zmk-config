@@ -45,7 +45,7 @@
         combo_apos {
             timeout-ms = <50>;
             key-positions = <28 29>;
-            bindings = <&kp apos>;
+            bindings = <&kp APOS>;
         };
     };
 };
