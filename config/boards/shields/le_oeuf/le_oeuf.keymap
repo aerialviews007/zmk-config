@@ -59,7 +59,7 @@
                       &kp Q          &kp W        &kp F         &kp P         &kp B                       &kp J        &kp L         &kp U         &kp Y          &kp SEMI   
                       &mt LSHFT A    &mt LCTRL R  &mt LALT S    &mt LCMD T    &kp G                       &kp M        &mt LCMD N    &mt LALT E    &mt LCTRL I    &mt LSHFT O
                       &kp Z          &kp X        &kp C         &kp D         &kp V                       &kp K        &kp H         &kp COMMA     &kp DOT        &kp FSLH
-                                                  &mo 2         &kp BSPC      &kp SPACE                   &kp LSHIFT   &sk ENTER     &mo 1
+                                                  &mo 2         &kp BSPC      &kp SPACE                   &sk LSHIFT   &kp ENTER     &mo 1
             >;
         };
 
