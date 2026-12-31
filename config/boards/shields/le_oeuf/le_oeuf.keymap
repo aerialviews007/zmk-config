@@ -20,6 +20,17 @@
 };
 
 / {
+    combos {
+        compatible = "zmk,combos";
+        combo_esc {
+            timeout-ms = <50>;
+            key-positions = <q w>;
+            bindings = <&kp ESC>;
+        };
+    };
+};
+
+/ {
     keymap {
         compatible = "zmk,keymap";
 
